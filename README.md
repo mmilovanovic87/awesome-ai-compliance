@@ -53,6 +53,7 @@ Associate Professor, University of Niš · 50+ papers on AI systems.
   [![GitHub](https://img.shields.io/github/stars/mmilovanovic87/gapsight?style=flat)](https://github.com/mmilovanovic87/gapsight)
 - [VerifyWise](https://github.com/bluewave-labs/verifywise) - Open-source AI governance platform covering EU AI Act, ISO 42001, NIST AI RMF.
 - [FRAI](https://frai.cc) - AI compliance checks with Git pre-commit hooks.
+- [MedTech AI Act Navigator](https://harishindl.github.io/medtech-ai-act-navigator/) - Free browser tool that classifies AI in medical devices under AI Act Art. 6 and maps obligations to MDR documentation.
 
 ---
 
