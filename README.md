@@ -90,6 +90,7 @@ Associate Professor, University of Niš · 50+ papers on AI systems.
 - [AI Incident Database](https://incidentdatabase.ai) - Documented real-world AI failures.
 - [NIST ARIA](https://airc.nist.gov/aria) - Assessing Risks and Impacts of AI benchmark.
 - [BigBench](https://github.com/google/BIG-bench) - Diverse tasks for LLM evaluation.
+- [Azoth](https://github.com/PsiDai/ai-compliance-mapping) - Open crosswalk of 35 controls to EU AI Act, NIST AI RMF and ISO 42001, with MCP server.
 
 ---
 
