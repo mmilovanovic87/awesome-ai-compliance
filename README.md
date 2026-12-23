@@ -82,6 +82,7 @@ Associate Professor, University of Niš · 50+ papers on AI systems.
 - [Deepchecks](https://deepchecks.com) - Testing and monitoring for ML models.
 - [SHAP](https://github.com/slundberg/shap) - Explainability for ML model outputs.
 - [LIME](https://github.com/marcotcr/lime) - Local interpretable model-agnostic explanations.
+- [NeoMundi Evidence Verify](https://pypi.org/project/neomundi-evidence-verify/) - Python package for checking archive structure and file hashes in exported AI measurement records.
 
 ---
 
